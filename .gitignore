@@ -59,3 +59,28 @@ modules.order
 Module.symvers
 Mkfile.old
 dkms.conf
+
+# --- JVM / tooling crash logs (accidentally committed) ---
+*.log
+hs_err_pid*.log
+replay_pid*.log
+heapdump*.hprof
+
+# --- STM32CubeIDE / ARM build output ---
+Debug/
+Release/
+*.d
+*.o
+*.elf
+*.map
+*.list
+*.lst
+*.su
+*.cyclo
+*.launch
+
+# --- ESP-IDF build output ---
+build/
+sdkconfig
+sdkconfig.old
+managed_components/
